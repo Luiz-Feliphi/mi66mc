@@ -1,17 +1,19 @@
 ```json
 {
-    "name": "mi66mc",
-    "age": "1#",
+    "name": "Luiz-Feliphi",
+    "age": "20#",
     "country": "Brazil",
-    "state": "RS - Rio Grande do Sul",
+    "state": "GO - Cristalina",
 
     "languages": [
         "Python",
         "JavaScript",
+        "CSS/HTML",
         "C",
-        "C#",
         "C++",
-        "CSS/HTML"
+        "C#",
+        "Java",
+
     ],
     
     "level": "Junior"
